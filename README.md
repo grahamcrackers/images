@@ -8,6 +8,7 @@ Docker base images published to [GitHub Container Registry](https://ghcr.io/grah
 |-------|------|-------------|
 | `ghcr.io/grahamcrackers/node22-pnpm` | `node:22-alpine` | Node.js 22 LTS with pnpm pre-installed via corepack |
 | `ghcr.io/grahamcrackers/node24-pnpm` | `node:24-alpine` | Node.js 24 with pnpm pre-installed via corepack |
+| `ghcr.io/grahamcrackers/node26-pnpm` | `node:26-alpine` | Node.js 26 with pnpm pre-installed via corepack |
 
 ## Tags
 
@@ -23,6 +24,7 @@ Pull an image:
 ```sh
 docker pull ghcr.io/grahamcrackers/node22-pnpm:latest
 docker pull ghcr.io/grahamcrackers/node24-pnpm:latest
+docker pull ghcr.io/grahamcrackers/node26-pnpm:latest
 ```
 
 Use as a base in your own Dockerfile:

@@ -6,6 +6,7 @@ on:
     paths:
       - "node22-pnpm/Dockerfile"
       - "node24-pnpm/Dockerfile"
+      - "node26-pnpm/Dockerfile"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
 
@@ -27,6 +28,8 @@ jobs:
             context: node22-pnpm
           - node: "24"
             context: node24-pnpm
+          - node: "26"
+            context: node26-pnpm
 
     steps:
       - uses: actions/checkout@v4
