@@ -44,3 +44,19 @@ Run interactively:
 ```sh
 docker run --rm -it ghcr.io/grahamcrackers/node24-pnpm:latest sh
 ```
+
+## Adding extra packages
+
+These images are Alpine-based, so use `apk` to add packages in your Dockerfile:
+
+```dockerfile
+FROM ghcr.io/grahamcrackers/node22-pnpm:latest
+
+RUN apk add --no-cache nano jq curl git
+```
+
+The `--no-cache` flag skips the local index cache, keeping the image smaller. To find a package name:
+
+```sh
+docker run --rm ghcr.io/grahamcrackers/node22-pnpm:latest apk search <name>
+```
